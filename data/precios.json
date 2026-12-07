@@ -158,7 +158,8 @@
             {"d": "2026-11-01", "market": 18.45, "low": 16, "mid": 21.22, "high": 164.7, "fuente": "tcgcsv"},
             {"d": "2026-11-15", "market": 17.03, "low": 15.15, "mid": 19.99, "high": 164.7, "fuente": "tcgcsv"},
             {"d": "2026-11-23", "market": 17.08, "low": 15.55, "mid": 20.06, "high": 164.7, "fuente": "tcgcsv"},
-            {"d": "2026-11-30", "market": 17.13, "low": 15, "mid": 19.72, "high": 164.7, "fuente": "tcgcsv"}
+            {"d": "2026-11-30", "market": 17.13, "low": 15, "mid": 19.72, "high": 164.7, "fuente": "tcgcsv"},
+            {"d": "2026-12-07", "market": 17.36, "low": 15.5, "mid": 19.95, "high": 164.7, "fuente": "tcgcsv"}
           ]
         },
         "cardmarket": [
@@ -172,7 +173,8 @@
           {"d": "2026-11-02", "avg": 20.03, "low": 7.9, "trend": 19.16, "avg1": 12.85, "avg7": 16.85, "avg30": 19.55, "fuente": "cardmarket", "eurUsd": 1.1216, "fechaTasa": "2026-11-02"},
           {"d": "2026-11-09", "avg": 20.03, "low": 9.02, "trend": 18.92, "avg1": 15, "avg7": 20.54, "avg30": 20.12, "fuente": "cardmarket", "eurUsd": 1.1193, "fechaTasa": "2026-11-09"},
           {"d": "2026-11-16", "avg": 20.03, "low": 9.92, "trend": 17.83, "avg1": 13.93, "avg7": 19.13, "avg30": 19.84, "fuente": "cardmarket", "eurUsd": 1.1014, "fechaTasa": "2026-11-16"},
-          {"d": "2026-11-29", "avg": 19.68, "low": 8, "trend": 16.91, "avg1": 18.63, "avg7": 17.54, "avg30": 19.22, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"}
+          {"d": "2026-11-29", "avg": 19.68, "low": 8, "trend": 16.91, "avg1": 18.63, "avg7": 17.54, "avg30": 19.22, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"},
+          {"d": "2026-12-07", "avg": 19.68, "low": 8, "trend": 16.26, "avg1": 17.5, "avg7": 17.58, "avg30": 19.12, "fuente": "cardmarket", "eurUsd": 1.0865, "fechaTasa": "2026-12-07"}
         ]
       }
     },
@@ -337,7 +339,8 @@
             {"d": "2026-11-01", "market": 10.28, "low": 8.99, "mid": 11.25, "high": 110.48, "fuente": "tcgcsv"},
             {"d": "2026-11-15", "market": 8.83, "low": 7.99, "mid": 10.71, "high": 109.82, "fuente": "tcgcsv"},
             {"d": "2026-11-23", "market": 8.63, "low": 6.21, "mid": 10.4, "high": 109.82, "fuente": "tcgcsv"},
-            {"d": "2026-11-30", "market": 8.73, "low": 7.7, "mid": 10.27, "high": 109.47, "fuente": "tcgcsv"}
+            {"d": "2026-11-30", "market": 8.73, "low": 7.7, "mid": 10.27, "high": 109.47, "fuente": "tcgcsv"},
+            {"d": "2026-12-07", "market": 8.99, "low": 7.49, "mid": 10.25, "high": 109.27, "fuente": "tcgcsv"}
           ]
         },
         "cardmarket": [
@@ -350,7 +353,8 @@
           {"d": "2026-11-02", "avg": 4.34, "low": 2, "trend": 3.85, "avg1": 3.32, "avg7": 4.17, "avg30": 4.23, "fuente": "cardmarket", "eurUsd": 1.1216, "fechaTasa": "2026-11-02"},
           {"d": "2026-11-09", "avg": 4.34, "low": 2, "trend": 4.13, "avg1": 3.62, "avg7": 4.18, "avg30": 4.06, "fuente": "cardmarket", "eurUsd": 1.1193, "fechaTasa": "2026-11-09"},
           {"d": "2026-11-16", "avg": 4.34, "low": 2, "trend": 3.78, "avg1": 3.99, "avg7": 3.66, "avg30": 3.97, "fuente": "cardmarket", "eurUsd": 1.1014, "fechaTasa": "2026-11-16"},
-          {"d": "2026-11-29", "avg": 4.03, "low": 2.19, "trend": 4.07, "avg1": 5, "avg7": 3.76, "avg30": 3.95, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"}
+          {"d": "2026-11-29", "avg": 4.03, "low": 2.19, "trend": 4.07, "avg1": 5, "avg7": 3.76, "avg30": 3.95, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"},
+          {"d": "2026-12-07", "avg": 4.03, "low": 0.9, "trend": 4.45, "avg1": 5, "avg7": 4.19, "avg30": 3.95, "fuente": "cardmarket", "eurUsd": 1.0865, "fechaTasa": "2026-12-07"}
         ]
       }
     },
@@ -515,7 +519,8 @@
             {"d": "2026-11-01", "market": 6.1, "low": 3.99, "mid": 7.8, "high": 100, "fuente": "tcgcsv"},
             {"d": "2026-11-15", "market": 6.79, "low": 3.25, "mid": 7.91, "high": 96.95, "fuente": "tcgcsv"},
             {"d": "2026-11-23", "market": 6.76, "low": 4, "mid": 7.99, "high": 4321, "fuente": "tcgcsv"},
-            {"d": "2026-11-30", "market": 6.39, "low": 3.69, "mid": 7.5, "high": 96.95, "fuente": "tcgcsv"}
+            {"d": "2026-11-30", "market": 6.39, "low": 3.69, "mid": 7.5, "high": 96.95, "fuente": "tcgcsv"},
+            {"d": "2026-12-07", "market": 6.9, "low": 3.67, "mid": 7.85, "high": 96.95, "fuente": "tcgcsv"}
           ]
         },
         "cardmarket": [
@@ -528,7 +533,8 @@
           {"d": "2026-11-02", "avg": 7.09, "low": 3, "trend": 6.92, "avg1": 6.8, "avg7": 6.94, "avg30": 7.12, "fuente": "cardmarket", "eurUsd": 1.1216, "fechaTasa": "2026-11-02"},
           {"d": "2026-11-09", "avg": 7.09, "low": 2.98, "trend": 7.22, "avg1": 8.2, "avg7": 7.54, "avg30": 7.14, "fuente": "cardmarket", "eurUsd": 1.1193, "fechaTasa": "2026-11-09"},
           {"d": "2026-11-16", "avg": 7.09, "low": 2.98, "trend": 7.87, "avg1": 5.97, "avg7": 7.63, "avg30": 7.29, "fuente": "cardmarket", "eurUsd": 1.1014, "fechaTasa": "2026-11-16"},
-          {"d": "2026-11-29", "avg": 7.34, "low": 2.9, "trend": 7.6, "avg1": 7.11, "avg7": 7.67, "avg30": 7.45, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"}
+          {"d": "2026-11-29", "avg": 7.34, "low": 2.9, "trend": 7.6, "avg1": 7.11, "avg7": 7.67, "avg30": 7.45, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"},
+          {"d": "2026-12-07", "avg": 7.34, "low": 2.9, "trend": 7, "avg1": 8.57, "avg7": 6.89, "avg30": 7.45, "fuente": "cardmarket", "eurUsd": 1.0865, "fechaTasa": "2026-12-07"}
         ]
       }
     },
@@ -693,7 +699,8 @@
             {"d": "2026-11-01", "market": 300.72, "low": 269.98, "mid": 344.99, "high": 10000, "fuente": "tcgcsv"},
             {"d": "2026-11-15", "market": 287.6, "low": 253.74, "mid": 333.07, "high": 10000, "fuente": "tcgcsv"},
             {"d": "2026-11-23", "market": 277.65, "low": 235.01, "mid": 328.59, "high": 10000, "fuente": "tcgcsv"},
-            {"d": "2026-11-30", "market": 291.75, "low": 249.99, "mid": 338.22, "high": 10000, "fuente": "tcgcsv"}
+            {"d": "2026-11-30", "market": 291.75, "low": 249.99, "mid": 338.22, "high": 10000, "fuente": "tcgcsv"},
+            {"d": "2026-12-07", "market": 298.85, "low": 219.5, "mid": 335.25, "high": 10000, "fuente": "tcgcsv"}
           ]
         },
         "cardmarket": [
@@ -706,7 +713,8 @@
           {"d": "2026-11-02", "avg": 336.32, "low": 220, "trend": 324.27, "avg1": 305.61, "avg7": 356.2, "avg30": 334.11, "fuente": "cardmarket", "eurUsd": 1.1216, "fechaTasa": "2026-11-02"},
           {"d": "2026-11-09", "avg": 336.32, "low": 180, "trend": 317.02, "avg1": 317.5, "avg7": 332.87, "avg30": 330.52, "fuente": "cardmarket", "eurUsd": 1.1193, "fechaTasa": "2026-11-09"},
           {"d": "2026-11-16", "avg": 336.32, "low": 180, "trend": 332.78, "avg1": 284.95, "avg7": 327.93, "avg30": 329.49, "fuente": "cardmarket", "eurUsd": 1.1014, "fechaTasa": "2026-11-16"},
-          {"d": "2026-11-29", "avg": 337.11, "low": 209.99, "trend": 296.24, "avg1": 241.67, "avg7": 319.87, "avg30": 329.88, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"}
+          {"d": "2026-11-29", "avg": 337.11, "low": 209.99, "trend": 296.24, "avg1": 241.67, "avg7": 319.87, "avg30": 329.88, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"},
+          {"d": "2026-12-07", "avg": 337.11, "low": 150, "trend": 307.96, "avg1": 295, "avg7": 324.66, "avg30": 315.15, "fuente": "cardmarket", "eurUsd": 1.0865, "fechaTasa": "2026-12-07"}
         ]
       }
     },
@@ -832,7 +840,8 @@
             {"d": "2026-11-01", "market": 242.53, "low": 200, "mid": 278.45, "high": 549.95, "fuente": "tcgcsv"},
             {"d": "2026-11-15", "market": 221.91, "low": 197.99, "mid": 257.99, "high": 549.95, "fuente": "tcgcsv"},
             {"d": "2026-11-23", "market": 215.33, "low": 184.47, "mid": 247.87, "high": 4321, "fuente": "tcgcsv"},
-            {"d": "2026-11-30", "market": 205.29, "low": 197.25, "mid": 241.28, "high": 697.15, "fuente": "tcgcsv"}
+            {"d": "2026-11-30", "market": 205.29, "low": 197.25, "mid": 241.28, "high": 697.15, "fuente": "tcgcsv"},
+            {"d": "2026-12-07", "market": 209.52, "low": 199.99, "mid": 242.14, "high": 696.65, "fuente": "tcgcsv"}
           ]
         },
         "cardmarket": [
@@ -845,7 +854,8 @@
           {"d": "2026-11-02", "avg": 272.09, "low": 140, "trend": 215.37, "avg1": 330, "avg7": 206.74, "avg30": 249.61, "fuente": "cardmarket", "eurUsd": 1.1216, "fechaTasa": "2026-11-02"},
           {"d": "2026-11-09", "avg": 226.98, "low": 160, "trend": 207.28, "avg1": 220, "avg7": 217.89, "avg30": 240.41, "fuente": "cardmarket", "eurUsd": 1.1193, "fechaTasa": "2026-11-09"},
           {"d": "2026-11-16", "avg": 226.98, "low": 150, "trend": 186.31, "avg1": 222.5, "avg7": 235.83, "avg30": 239.09, "fuente": "cardmarket", "eurUsd": 1.1014, "fechaTasa": "2026-11-16"},
-          {"d": "2026-11-29", "avg": 215.29, "low": 160, "trend": 227.04, "avg1": 341.14, "avg7": 214.47, "avg30": 215.9, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"}
+          {"d": "2026-11-29", "avg": 215.29, "low": 160, "trend": 227.04, "avg1": 341.14, "avg7": 214.47, "avg30": 215.9, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"},
+          {"d": "2026-12-07", "avg": 215.29, "low": 160, "trend": 218.82, "avg1": 210, "avg7": 226.69, "avg30": 215.95, "fuente": "cardmarket", "eurUsd": 1.0865, "fechaTasa": "2026-12-07"}
         ]
       }
     },
@@ -1010,7 +1020,8 @@
             {"d": "2026-11-01", "market": 2298.95, "low": 1799.99, "mid": 2302.48, "high": 19362.8, "fuente": "tcgcsv"},
             {"d": "2026-11-15", "market": 2324.94, "low": 1804.98, "mid": 2300, "high": 17060.82, "fuente": "tcgcsv"},
             {"d": "2026-11-23", "market": 2149.1, "low": 1626.04, "mid": 2275, "high": 17422.31, "fuente": "tcgcsv"},
-            {"d": "2026-11-30", "market": 2045.92, "low": 1625.9, "mid": 2099.99, "high": 6000, "fuente": "tcgcsv"}
+            {"d": "2026-11-30", "market": 2045.92, "low": 1625.9, "mid": 2099.99, "high": 6000, "fuente": "tcgcsv"},
+            {"d": "2026-12-07", "market": 2100.43, "low": 1794.97, "mid": 2199.99, "high": 6000, "fuente": "tcgcsv"}
           ]
         },
         "cardmarket": [
@@ -1023,7 +1034,8 @@
           {"d": "2026-11-02", "avg": 1944, "low": 250, "trend": 1995.01, "avg1": 500, "avg7": 1834.3, "avg30": 1730.43, "fuente": "cardmarket", "eurUsd": 1.1216, "fechaTasa": "2026-11-02"},
           {"d": "2026-11-09", "avg": 1944, "low": 250, "trend": 1852.67, "avg1": 240, "avg7": 2148.78, "avg30": 1793.63, "fuente": "cardmarket", "eurUsd": 1.1193, "fechaTasa": "2026-11-09"},
           {"d": "2026-11-16", "avg": 1944, "low": 250, "trend": 1872.01, "avg1": 1775, "avg7": 1945.63, "avg30": 1790.22, "fuente": "cardmarket", "eurUsd": 1.1014, "fechaTasa": "2026-11-16"},
-          {"d": "2026-11-29", "avg": 2118.58, "low": 250, "trend": 1586.75, "avg1": 1575, "avg7": 1546.66, "avg30": 1839.07, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"}
+          {"d": "2026-11-29", "avg": 2118.58, "low": 250, "trend": 1586.75, "avg1": 1575, "avg7": 1546.66, "avg30": 1839.07, "fuente": "cardmarket", "eurUsd": 1.0957, "fechaTasa": "2026-11-27"},
+          {"d": "2026-12-07", "avg": 2118.58, "low": 200, "trend": 1865.08, "avg1": 1850, "avg7": 1788.69, "avg30": 1870.83, "fuente": "cardmarket", "eurUsd": 1.0865, "fechaTasa": "2026-12-07"}
         ]
       }
     }
@@ -1058,7 +1070,7 @@
       "url": "https://frankfurter.dev"
     }
   },
-  "actualizado": "2026-11-30T23:07:15.751Z",
+  "actualizado": "2026-12-07T23:36:13.266Z",
   "estado": {
     "tcgplayer": {
       "tcgcsv": 6,
